@@ -1,0 +1,15 @@
+{
+  "name": "qr-converter",
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "kv_namespaces": [
+    {
+      "binding": "QR_LINKS",
+      "id": "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
+    }
+  ],
+  "compatibility_flags": ["nodejs_compat"],
+  "routes": [
+    { "pattern": "your-custom-domain.com/s/*", "custom_domain": false }
+  ]
+}

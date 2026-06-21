@@ -1,0 +1,21 @@
+{
+  "name": "qr-converter",
+  "version": "1.0.0",
+  "description": "二维码生成器 + 短链服务 — Pemee (润物 · PEMEE)",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test/api.test.js"
+  },
+  "dependencies": {
+    "itty-router": "^5.0.18",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250601.0",
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^5.7.0",
+    "wrangler": "^3.110.0"
+  }
+}
